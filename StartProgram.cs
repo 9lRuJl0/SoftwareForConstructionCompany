@@ -13,11 +13,15 @@ namespace SoftwareForConstructionCompany
         {
             ApartmentsService apartmentsService = new ApartmentsService();
 
+            apartmentsService.ApartmentsList();
+
             while (true)
             {
                 Console.WriteLine("=== Меню строительной компании ===");
                 Console.WriteLine();
+
                 Console.WriteLine("1. - Показать наличие всех квартир");
+                Console.WriteLine();
 
                 Console.WriteLine("2. - Показать количество занятых квартир");
                 Console.WriteLine();

@@ -11,8 +11,7 @@ namespace SoftwareForConstructionCompany
         public int Number {  get; set; }
         public double Area { get; set; }
         public Person Person { get; set; }
-
-        public Apartment(int number) 
+        public Apartment(int number, double area) 
         { 
             this.Number = number; 
             this.Area = 0;
